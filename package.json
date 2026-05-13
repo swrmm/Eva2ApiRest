@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/QQXKLN/api-evaluacion.git"
+    "url": "git+https://github.com/swrmm/Eva2ApiRest"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/QQXKLN/api-evaluacion/issues"
+    "url": "https://github.com/swrmm/Eva2ApiRest/issues"
   },
-  "homepage": "https://github.com/QQXKLN/api-evaluacion#readme",
+  "homepage": "https://github.com/swrmm/Eva2ApiRest#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",

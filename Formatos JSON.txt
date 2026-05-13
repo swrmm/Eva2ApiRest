@@ -1,0 +1,25 @@
+Podcasts       http://localhost:3000/api/podcasts
+
+{
+  "titulo": "Episodio piloto",
+  "descripcion": "Presentacion del podcast",
+  "duracion_segundos": 1800,
+  "fecha_publicacion": "2026-05-13",
+  "presentador": "Fabian Mora",
+  "publicado": true
+}
+
+Talleres Mecanicos  http://localhost:3000/api/talleres      
+
+
+
+{
+  "nombre_taller": "Taller Mora",
+  "direccion": "Av. Principal 123",
+  "telefono": "+56912345678",
+  "especialidad": "Mecanica general",
+  "horario": "Lunes a viernes 09:00-18:00",
+  "calificacion": 4.75,
+  "activo": true
+}
+

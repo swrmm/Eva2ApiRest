@@ -1,5 +1,10 @@
 const TallerModel = require('../models/tallerModel');
 
+const calificacionValida = (calificacion) => {
+    const calificacionTexto = String(calificacion);
+    return /^\d+(\.\d{1,2})?$/.test(calificacionTexto) && calificacion >= 0 && calificacion <= 5;
+};
+
 const createTaller = async (req, res) => {
     try {
         const { nombre_taller, direccion, telefono, especialidad, horario, calificacion, activo } = req.body;
@@ -8,8 +13,8 @@ const createTaller = async (req, res) => {
             return res.status(400).json({ error: 'Faltan campos obligatorios: nombre_taller o calificacion.' });
         }
 
-        if (calificacion < 0 || calificacion > 5) {
-            return res.status(400).json({ error: 'La calificacion debe estar entre 0 y 5.' });
+        if (!calificacionValida(calificacion)) {
+            return res.status(400).json({ error: 'La calificacion debe estar entre 0 y 5 y tener maximo dos decimales.' });
         }
 
         const nuevoTaller = { nombre_taller, direccion, telefono, especialidad, horario, calificacion, activo };
@@ -49,8 +54,8 @@ const updateTaller = async (req, res) => {
             return res.status(400).json({ error: 'Faltan campos obligatorios para actualizar.' });
         }
 
-        if (calificacion < 0 || calificacion > 5) {
-            return res.status(400).json({ error: 'La calificacion debe estar entre 0 y 5.' });
+        if (!calificacionValida(calificacion)) {
+            return res.status(400).json({ error: 'La calificacion debe estar entre 0 y 5 y tener maximo dos decimales.' });
         }
 
         const tallerEditado = { nombre_taller, direccion, telefono, especialidad, horario, calificacion, activo };
